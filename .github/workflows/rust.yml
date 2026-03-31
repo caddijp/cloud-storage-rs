@@ -18,14 +18,14 @@ jobs:
         features: ["--features sync", "--no-default-features --features sync,rustls-tls", "--all-features"]
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5 # v2.7.0
     # - name: Run cargo fmt
     #   uses: actions-rs/cargo@v1
     #   with:
     #     command: fmt
     #     args: -- --check
     - name: Run cargo clippy
-      uses: actions-rs/clippy-check@v1
+      uses: actions-rs/clippy-check@b5b5f21f4797c02da247df37026fcd0a5024aa4d # v1.0.7
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
         args: -- -D warnings
